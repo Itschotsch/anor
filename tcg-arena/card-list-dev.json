@@ -64,12 +64,12 @@
     "name": "Elementarwandel",
     "Element": "aeris",
     "type": "Ereignis",
-    "cost": 3,
+    "cost": 2,
     "face": {
       "front": {
         "name": "Elementarwandel",
         "type": "Ereignis",
-        "cost": 3,
+        "cost": 2,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/152.jpg"
       }
     }
@@ -424,12 +424,12 @@
     "name": "“Halt!”",
     "Element": "magica",
     "type": "Ereignis",
-    "cost": 3,
+    "cost": 2,
     "face": {
       "front": {
         "name": "“Halt!”",
         "type": "Ereignis",
-        "cost": 3,
+        "cost": 2,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/221.jpg"
       }
     }
@@ -529,12 +529,12 @@
     "name": "Zerschmettern",
     "Element": "magica",
     "type": "Ereignis",
-    "cost": 8,
+    "cost": 6,
     "face": {
       "front": {
         "name": "Zerschmettern",
         "type": "Ereignis",
-        "cost": 8,
+        "cost": 6,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/237.jpg"
       }
     }
@@ -1069,12 +1069,12 @@
     "name": "Wache des Trosses",
     "Element": "aqua",
     "type": "Charakter",
-    "cost": 3,
+    "cost": 4,
     "face": {
       "front": {
         "name": "Wache des Trosses",
         "type": "Charakter",
-        "cost": 3,
+        "cost": 4,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/374.jpg"
       }
     }
@@ -1474,12 +1474,12 @@
     "name": "Pekars Segen",
     "Element": "magica",
     "type": "Manifestation",
-    "cost": 5,
+    "cost": 4,
     "face": {
       "front": {
         "name": "Pekars Segen",
         "type": "Manifestation",
-        "cost": 5,
+        "cost": 4,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/464.jpg"
       }
     }
@@ -2824,12 +2824,12 @@
     "name": "Dr. Viktoire Ladon Crick",
     "Element": "aqua",
     "type": "Charakter",
-    "cost": 3,
+    "cost": 4,
     "face": {
       "front": {
         "name": "Dr. Viktoire Ladon Crick",
         "type": "Charakter",
-        "cost": 3,
+        "cost": 4,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/592.jpg"
       }
     }
@@ -3181,13 +3181,13 @@
   },
   "624": {
     "id": "624",
-    "name": "Theo Kohlfeld, schießwütiger Landsknecht",
+    "name": "Theo Kohlfeld, schiesswütiger Landsknecht",
     "Element": "ignis",
     "type": "Charakter",
     "cost": 5,
     "face": {
       "front": {
-        "name": "Theo Kohlfeld, schießwütiger Landsknecht",
+        "name": "Theo Kohlfeld, schiesswütiger Landsknecht",
         "type": "Charakter",
         "cost": 5,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/624.jpg"
@@ -3511,13 +3511,13 @@
   },
   "652": {
     "id": "652",
-    "name": "Erfolgreiche Jagd",
+    "name": "Erfolgreiche Jagt",
     "Element": "aeris",
     "type": "Ereignis",
     "cost": 5,
     "face": {
       "front": {
-        "name": "Erfolgreiche Jagd",
+        "name": "Erfolgreiche Jagt",
         "type": "Ereignis",
         "cost": 5,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/652.jpg"
@@ -3619,12 +3619,12 @@
     "name": "Geschenk des Schicksals",
     "Element": "magica",
     "type": "Ereignis",
-    "cost": 5,
+    "cost": 4,
     "face": {
       "front": {
         "name": "Geschenk des Schicksals",
         "type": "Ereignis",
-        "cost": 5,
+        "cost": 4,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/660.jpg"
       }
     }
@@ -3679,12 +3679,12 @@
     "name": "Gefälschte Besitzurkunde",
     "Element": "aqua",
     "type": "Manifestation",
-    "cost": 5,
+    "cost": 4,
     "face": {
       "front": {
         "name": "Gefälschte Besitzurkunde",
         "type": "Manifestation",
-        "cost": 5,
+        "cost": 4,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/664.jpg"
       }
     }
@@ -3739,12 +3739,12 @@
     "name": "Dolch aus Tränen",
     "Element": "aqua",
     "type": "Ereignis",
-    "cost": 3,
+    "cost": 1,
     "face": {
       "front": {
         "name": "Dolch aus Tränen",
         "type": "Ereignis",
-        "cost": 3,
+        "cost": 1,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/669.jpg"
       }
     }
