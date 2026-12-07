@@ -944,6 +944,21 @@
       }
     }
   },
+  "345": {
+    "id": "345",
+    "name": "Magicatempel",
+    "Element": "magica",
+    "type": "Manifestation",
+    "cost": 4,
+    "face": {
+      "front": {
+        "name": "Magicatempel",
+        "type": "Manifestation",
+        "cost": 4,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/345.jpg"
+      }
+    }
+  },
   "350": {
     "id": "350",
     "name": "Jannik, rasender Rekrut",
@@ -3191,6 +3206,21 @@
         "type": "Ereignis",
         "cost": 2,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/582.jpg"
+      }
+    }
+  },
+  "583": {
+    "id": "583",
+    "name": "Experimentelle Glyphen",
+    "Element": "magica",
+    "type": "Ereignis",
+    "cost": 3,
+    "face": {
+      "front": {
+        "name": "Experimentelle Glyphen",
+        "type": "Ereignis",
+        "cost": 3,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/583.jpg"
       }
     }
   },
