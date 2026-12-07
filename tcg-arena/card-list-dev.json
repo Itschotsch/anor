@@ -164,6 +164,21 @@
       }
     }
   },
+  "171": {
+    "id": "171",
+    "name": "Tirolitklumpen",
+    "Element": "ungeprägt",
+    "type": "Manifestation",
+    "cost": 2,
+    "face": {
+      "front": {
+        "name": "Tirolitklumpen",
+        "type": "Manifestation",
+        "cost": 2,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/171.jpg"
+      }
+    }
+  },
   "173": {
     "id": "173",
     "name": "Siegel verankern",
