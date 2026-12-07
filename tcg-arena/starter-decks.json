@@ -1,6 +1,6 @@
 [
 {
-  "title": "Schwert & Feder",
+  "title": "SD1 Schwert & Feder",
   "id": "33d04f3d-08a0-496f-819f-25d1f3b75f13",
   "cardCount": 50,
   "createdAt": "2026-05-30T19:35:34.937Z",
@@ -164,7 +164,7 @@
   }
 },
 {
-  "title": "Stürmischer Heereszug",
+  "title": "SD2 Stürmischer Heereszug",
   "id": "728c82f8-b788-4f76-bb6a-99999bf1d8ab",
   "cardCount": 50,
   "createdAt": "2026-05-30T19:40:30.286Z",
@@ -356,7 +356,7 @@
   }
 },
 {
-  "title": "Magischer Wall",
+  "title": "SD3 Magischer Wall",
   "id": "ebd91e10-2996-440f-9fba-a5624064bf3e",
   "cardCount": 50,
   "createdAt": "2026-05-30T19:33:04.921Z",
