@@ -374,6 +374,21 @@
       }
     }
   },
+  "215": {
+    "id": "215",
+    "name": "Den Kreislauf ehren",
+    "Element": "terra",
+    "type": "Ereignis",
+    "cost": 4,
+    "face": {
+      "front": {
+        "name": "Den Kreislauf ehren",
+        "type": "Ereignis",
+        "cost": 4,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/215.jpg"
+      }
+    }
+  },
   "217": {
     "id": "217",
     "name": "Moment zum Durchatmen",
@@ -416,6 +431,21 @@
         "type": "Ereignis",
         "cost": 4,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/219.jpg"
+      }
+    }
+  },
+  "220": {
+    "id": "220",
+    "name": "Das Gleichgewicht wahren",
+    "Element": "magica",
+    "type": "Ereignis",
+    "cost": 2,
+    "face": {
+      "front": {
+        "name": "Das Gleichgewicht wahren",
+        "type": "Ereignis",
+        "cost": 2,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/220.jpg"
       }
     }
   },
@@ -494,6 +524,21 @@
       }
     }
   },
+  "226": {
+    "id": "226",
+    "name": "Die Sanduhr drehen",
+    "Element": "aeris",
+    "type": "Ereignis",
+    "cost": 2,
+    "face": {
+      "front": {
+        "name": "Die Sanduhr drehen",
+        "type": "Ereignis",
+        "cost": 2,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/226.jpg"
+      }
+    }
+  },
   "227": {
     "id": "227",
     "name": "Schubsen",
@@ -506,6 +551,21 @@
         "type": "Ereignis",
         "cost": 4,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/227.jpg"
+      }
+    }
+  },
+  "229": {
+    "id": "229",
+    "name": "Irreführung",
+    "Element": "aqua",
+    "type": "Ereignis",
+    "cost": 4,
+    "face": {
+      "front": {
+        "name": "Irreführung",
+        "type": "Ereignis",
+        "cost": 4,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/229.jpg"
       }
     }
   },
@@ -689,6 +749,21 @@
       }
     }
   },
+  "311": {
+    "id": "311",
+    "name": "Wächter von Irgendwie",
+    "Element": "aqua",
+    "type": "Charakter",
+    "cost": 3,
+    "face": {
+      "front": {
+        "name": "Wächter von Irgendwie",
+        "type": "Charakter",
+        "cost": 3,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/311.jpg"
+      }
+    }
+  },
   "317": {
     "id": "317",
     "name": "Knappe Heinrich, der Treue",
@@ -794,6 +869,21 @@
       }
     }
   },
+  "337": {
+    "id": "337",
+    "name": "Konstrukt aus der Zwergenschmiede",
+    "Element": "ignis",
+    "type": "Charakter",
+    "cost": 6,
+    "face": {
+      "front": {
+        "name": "Konstrukt aus der Zwergenschmiede",
+        "type": "Charakter",
+        "cost": 6,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/337.jpg"
+      }
+    }
+  },
   "338": {
     "id": "338",
     "name": "Hofkanzler Gandur, Meister der Propaganda",
@@ -881,6 +971,21 @@
         "type": "Charakter",
         "cost": 2,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/352.jpg"
+      }
+    }
+  },
+  "353": {
+    "id": "353",
+    "name": "Wächterin von Irgendwo",
+    "Element": "ignis",
+    "type": "Charakter",
+    "cost": 2,
+    "face": {
+      "front": {
+        "name": "Wächterin von Irgendwo",
+        "type": "Charakter",
+        "cost": 2,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/353.jpg"
       }
     }
   },
@@ -1049,6 +1154,51 @@
       }
     }
   },
+  "370": {
+    "id": "370",
+    "name": "Wächter von Irgendwem",
+    "Element": "terra",
+    "type": "Charakter",
+    "cost": 2,
+    "face": {
+      "front": {
+        "name": "Wächter von Irgendwem",
+        "type": "Charakter",
+        "cost": 2,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/370.jpg"
+      }
+    }
+  },
+  "371": {
+    "id": "371",
+    "name": "Rekrut aus Steinfurt",
+    "Element": "aqua",
+    "type": "Charakter",
+    "cost": 1,
+    "face": {
+      "front": {
+        "name": "Rekrut aus Steinfurt",
+        "type": "Charakter",
+        "cost": 1,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/371.jpg"
+      }
+    }
+  },
+  "372": {
+    "id": "372",
+    "name": "Laus",
+    "Element": "ignis",
+    "type": "Charakter",
+    "cost": 3,
+    "face": {
+      "front": {
+        "name": "Laus",
+        "type": "Charakter",
+        "cost": 3,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/372.jpg"
+      }
+    }
+  },
   "373": {
     "id": "373",
     "name": "Soldat Trumpfer, finsterer Deserteur",
@@ -1169,6 +1319,36 @@
       }
     }
   },
+  "386": {
+    "id": "386",
+    "name": "Magier des Wasserwalls",
+    "Element": "aqua",
+    "type": "Charakter",
+    "cost": 3,
+    "face": {
+      "front": {
+        "name": "Magier des Wasserwalls",
+        "type": "Charakter",
+        "cost": 3,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/386.jpg"
+      }
+    }
+  },
+  "389": {
+    "id": "389",
+    "name": "Hüne",
+    "Element": "terra",
+    "type": "Charakter",
+    "cost": 3,
+    "face": {
+      "front": {
+        "name": "Hüne",
+        "type": "Charakter",
+        "cost": 3,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/389.jpg"
+      }
+    }
+  },
   "390": {
     "id": "390",
     "name": "Runa Dreyschuß, Herrin der Bresche",
@@ -1181,6 +1361,21 @@
         "type": "Charakter",
         "cost": 3,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/390.jpg"
+      }
+    }
+  },
+  "391": {
+    "id": "391",
+    "name": "Windiger Jäger",
+    "Element": "aeris",
+    "type": "Charakter",
+    "cost": 2,
+    "face": {
+      "front": {
+        "name": "Windiger Jäger",
+        "type": "Charakter",
+        "cost": 2,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/391.jpg"
       }
     }
   },
@@ -1574,6 +1769,21 @@
       }
     }
   },
+  "471": {
+    "id": "471",
+    "name": "Eurestes, Archon des Südlichen Siegels",
+    "Element": "aeris",
+    "type": "Charakter",
+    "cost": 7,
+    "face": {
+      "front": {
+        "name": "Eurestes, Archon des Südlichen Siegels",
+        "type": "Charakter",
+        "cost": 7,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/471.jpg"
+      }
+    }
+  },
   "472": {
     "id": "472",
     "name": "Carmille, Beamtin der Hofkanzlei",
@@ -1586,6 +1796,21 @@
         "type": "Charakter",
         "cost": 2,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/472.jpg"
+      }
+    }
+  },
+  "473": {
+    "id": "473",
+    "name": "Laytja, Heilerin der Lüfte",
+    "Element": "aeris",
+    "type": "Charakter",
+    "cost": 3,
+    "face": {
+      "front": {
+        "name": "Laytja, Heilerin der Lüfte",
+        "type": "Charakter",
+        "cost": 3,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/473.jpg"
       }
     }
   },
@@ -1634,6 +1859,21 @@
       }
     }
   },
+  "478": {
+    "id": "478",
+    "name": "[Alt] Tekkadahn",
+    "Element": "terra",
+    "type": "Charakter",
+    "cost": 4,
+    "face": {
+      "front": {
+        "name": "[Alt] Tekkadahn",
+        "type": "Charakter",
+        "cost": 4,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/478.jpg"
+      }
+    }
+  },
   "479": {
     "id": "479",
     "name": "Sir Beolf, Hauptmann des Südlichen Siegels",
@@ -1646,6 +1886,21 @@
         "type": "Charakter",
         "cost": 5,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/479.jpg"
+      }
+    }
+  },
+  "480": {
+    "id": "480",
+    "name": "Aselhelm, Knapporal der Schwarzen Lilie",
+    "Element": "ignis",
+    "type": "Charakter",
+    "cost": 3,
+    "face": {
+      "front": {
+        "name": "Aselhelm, Knapporal der Schwarzen Lilie",
+        "type": "Charakter",
+        "cost": 3,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/480.jpg"
       }
     }
   },
@@ -1856,6 +2111,21 @@
         "type": "Ereignis",
         "cost": 3,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/494.jpg"
+      }
+    }
+  },
+  "496": {
+    "id": "496",
+    "name": "Kenrik, Söldner der Morgenröte",
+    "Element": "ignis",
+    "type": "Charakter",
+    "cost": 4,
+    "face": {
+      "front": {
+        "name": "Kenrik, Söldner der Morgenröte",
+        "type": "Charakter",
+        "cost": 4,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/496.jpg"
       }
     }
   },
@@ -2129,6 +2399,21 @@
       }
     }
   },
+  "521": {
+    "id": "521",
+    "name": "Ritter der Sturmlande",
+    "Element": "aeris",
+    "type": "Charakter",
+    "cost": 4,
+    "face": {
+      "front": {
+        "name": "Ritter der Sturmlande",
+        "type": "Charakter",
+        "cost": 4,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/521.jpg"
+      }
+    }
+  },
   "522": {
     "id": "522",
     "name": "Ser Trystan Eisenfaust",
@@ -2186,6 +2471,36 @@
         "type": "Charakter",
         "cost": 4,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/525.jpg"
+      }
+    }
+  },
+  "526": {
+    "id": "526",
+    "name": "Blitzangriff",
+    "Element": "aeris",
+    "type": "Ereignis",
+    "cost": 3,
+    "face": {
+      "front": {
+        "name": "Blitzangriff",
+        "type": "Ereignis",
+        "cost": 3,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/526.jpg"
+      }
+    }
+  },
+  "527": {
+    "id": "527",
+    "name": "Blutklinge",
+    "Element": "ignis",
+    "type": "Charakter",
+    "cost": 2,
+    "face": {
+      "front": {
+        "name": "Blutklinge",
+        "type": "Charakter",
+        "cost": 2,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/527.jpg"
       }
     }
   },
@@ -2279,6 +2594,21 @@
       }
     }
   },
+  "536": {
+    "id": "536",
+    "name": "Magische Übereinkunft",
+    "Element": "magica",
+    "type": "Ereignis",
+    "cost": 3,
+    "face": {
+      "front": {
+        "name": "Magische Übereinkunft",
+        "type": "Ereignis",
+        "cost": 3,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/536.jpg"
+      }
+    }
+  },
   "537": {
     "id": "537",
     "name": "Stichelnde Beleidigung",
@@ -2336,6 +2666,21 @@
         "type": "Charakter",
         "cost": 4,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/540.jpg"
+      }
+    }
+  },
+  "543": {
+    "id": "543",
+    "name": "Schwächung der Resonanz",
+    "Element": "aqua",
+    "type": "Ereignis",
+    "cost": 4,
+    "face": {
+      "front": {
+        "name": "Schwächung der Resonanz",
+        "type": "Ereignis",
+        "cost": 4,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/543.jpg"
       }
     }
   },
@@ -2414,6 +2759,21 @@
       }
     }
   },
+  "549": {
+    "id": "549",
+    "name": "Schwere Erschöpfung",
+    "Element": "terra",
+    "type": "Ereignis",
+    "cost": 4,
+    "face": {
+      "front": {
+        "name": "Schwere Erschöpfung",
+        "type": "Ereignis",
+        "cost": 4,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/549.jpg"
+      }
+    }
+  },
   "551": {
     "id": "551",
     "name": "Bromus",
@@ -2426,6 +2786,21 @@
         "type": "Charakter",
         "cost": 6,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/551.jpg"
+      }
+    }
+  },
+  "552": {
+    "id": "552",
+    "name": "Miriam",
+    "Element": "ignis",
+    "type": "Charakter",
+    "cost": 4,
+    "face": {
+      "front": {
+        "name": "Miriam",
+        "type": "Charakter",
+        "cost": 4,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/552.jpg"
       }
     }
   },
@@ -2594,6 +2969,51 @@
       }
     }
   },
+  "564": {
+    "id": "564",
+    "name": "EU08",
+    "Element": "aeris",
+    "type": "Charakter",
+    "cost": 4,
+    "face": {
+      "front": {
+        "name": "EU08",
+        "type": "Charakter",
+        "cost": 4,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/564.jpg"
+      }
+    }
+  },
+  "565": {
+    "id": "565",
+    "name": "EU10",
+    "Element": "aeris",
+    "type": "Charakter",
+    "cost": 3,
+    "face": {
+      "front": {
+        "name": "EU10",
+        "type": "Charakter",
+        "cost": 3,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/565.jpg"
+      }
+    }
+  },
+  "566": {
+    "id": "566",
+    "name": "Rettung der Weißen Wölfin",
+    "Element": "aeris",
+    "type": "Ereignis",
+    "cost": 2,
+    "face": {
+      "front": {
+        "name": "Rettung der Weißen Wölfin",
+        "type": "Ereignis",
+        "cost": 2,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/566.jpg"
+      }
+    }
+  },
   "567": {
     "id": "567",
     "name": "Wetterumschwung",
@@ -2621,6 +3041,21 @@
         "type": "Ereignis",
         "cost": 1,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/568.jpg"
+      }
+    }
+  },
+  "569": {
+    "id": "569",
+    "name": "Überwältigende Ereignisse",
+    "Element": "aeris",
+    "type": "Ereignis",
+    "cost": 3,
+    "face": {
+      "front": {
+        "name": "Überwältigende Ereignisse",
+        "type": "Ereignis",
+        "cost": 3,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/569.jpg"
       }
     }
   },
@@ -2714,6 +3149,21 @@
       }
     }
   },
+  "581": {
+    "id": "581",
+    "name": "Rückruf der Essenz",
+    "Element": "magica",
+    "type": "Ereignis",
+    "cost": 2,
+    "face": {
+      "front": {
+        "name": "Rückruf der Essenz",
+        "type": "Ereignis",
+        "cost": 2,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/581.jpg"
+      }
+    }
+  },
   "582": {
     "id": "582",
     "name": "Weltenwechsel",
@@ -2789,6 +3239,21 @@
       }
     }
   },
+  "588": {
+    "id": "588",
+    "name": "Gemeinsame Weihe",
+    "Element": "magica",
+    "type": "Ereignis",
+    "cost": 5,
+    "face": {
+      "front": {
+        "name": "Gemeinsame Weihe",
+        "type": "Ereignis",
+        "cost": 5,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/588.jpg"
+      }
+    }
+  },
   "589": {
     "id": "589",
     "name": "MU15",
@@ -2846,6 +3311,21 @@
         "type": "Charakter",
         "cost": 5,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/594.jpg"
+      }
+    }
+  },
+  "595": {
+    "id": "595",
+    "name": "Horizon Yvane Tilly",
+    "Element": "ignis",
+    "type": "Charakter",
+    "cost": 5,
+    "face": {
+      "front": {
+        "name": "Horizon Yvane Tilly",
+        "type": "Charakter",
+        "cost": 5,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/595.jpg"
       }
     }
   },
@@ -2909,6 +3389,21 @@
       }
     }
   },
+  "600": {
+    "id": "600",
+    "name": "Elementarkraken, Schrecken der Tiefsee",
+    "Element": "aqua",
+    "type": "Charakter",
+    "cost": 6,
+    "face": {
+      "front": {
+        "name": "Elementarkraken, Schrecken der Tiefsee",
+        "type": "Charakter",
+        "cost": 6,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/600.jpg"
+      }
+    }
+  },
   "601": {
     "id": "601",
     "name": "Taktisches Kalkül",
@@ -2921,6 +3416,21 @@
         "type": "Ereignis",
         "cost": 3,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/601.jpg"
+      }
+    }
+  },
+  "602": {
+    "id": "602",
+    "name": "Flüchtige Reflexion",
+    "Element": "aqua",
+    "type": "Ereignis",
+    "cost": 4,
+    "face": {
+      "front": {
+        "name": "Flüchtige Reflexion",
+        "type": "Ereignis",
+        "cost": 4,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/602.jpg"
       }
     }
   },
@@ -2966,6 +3476,21 @@
         "type": "Ereignis",
         "cost": 5,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/605.jpg"
+      }
+    }
+  },
+  "606": {
+    "id": "606",
+    "name": "Toxische Klingen",
+    "Element": "aqua",
+    "type": "Ereignis",
+    "cost": 6,
+    "face": {
+      "front": {
+        "name": "Toxische Klingen",
+        "type": "Ereignis",
+        "cost": 6,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/606.jpg"
       }
     }
   },
@@ -3056,6 +3581,21 @@
         "type": "Charakter",
         "cost": 5,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/614.jpg"
+      }
+    }
+  },
+  "615": {
+    "id": "615",
+    "name": "Gemeinsame Vergeltung",
+    "Element": "ignis",
+    "type": "Ereignis",
+    "cost": 2,
+    "face": {
+      "front": {
+        "name": "Gemeinsame Vergeltung",
+        "type": "Ereignis",
+        "cost": 2,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/615.jpg"
       }
     }
   },
@@ -3254,6 +3794,21 @@
       }
     }
   },
+  "629": {
+    "id": "629",
+    "name": "Herr Strauss, Fantenjäger",
+    "Element": "aqua",
+    "type": "Charakter",
+    "cost": 4,
+    "face": {
+      "front": {
+        "name": "Herr Strauss, Fantenjäger",
+        "type": "Charakter",
+        "cost": 4,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/629.jpg"
+      }
+    }
+  },
   "630": {
     "id": "630",
     "name": "Teichherr Rodan, Der Froschkönig",
@@ -3281,6 +3836,21 @@
         "type": "Charakter",
         "cost": 2,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/631.jpg"
+      }
+    }
+  },
+  "632": {
+    "id": "632",
+    "name": "Der Lichtbringer, Astralgestalt",
+    "Element": "magica",
+    "type": "Charakter",
+    "cost": 6,
+    "face": {
+      "front": {
+        "name": "Der Lichtbringer, Astralgestalt",
+        "type": "Charakter",
+        "cost": 6,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/632.jpg"
       }
     }
   },
@@ -3329,6 +3899,21 @@
       }
     }
   },
+  "636": {
+    "id": "636",
+    "name": "Azrael, Erzdämon",
+    "Element": "magica",
+    "type": "Charakter",
+    "cost": 5,
+    "face": {
+      "front": {
+        "name": "Azrael, Erzdämon",
+        "type": "Charakter",
+        "cost": 5,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/636.jpg"
+      }
+    }
+  },
   "637": {
     "id": "637",
     "name": "Lila Hirthe, naive Wirtstochter",
@@ -3341,6 +3926,21 @@
         "type": "Charakter",
         "cost": 2,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/637.jpg"
+      }
+    }
+  },
+  "638": {
+    "id": "638",
+    "name": "Owen Schattenweber, zwielichtiger Geschichtenerzähler",
+    "Element": "aeris",
+    "type": "Charakter",
+    "cost": 4,
+    "face": {
+      "front": {
+        "name": "Owen Schattenweber, zwielichtiger Geschichtenerzähler",
+        "type": "Charakter",
+        "cost": 4,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/638.jpg"
       }
     }
   },
@@ -3401,6 +4001,21 @@
         "type": "Charakter",
         "cost": 3,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/643.jpg"
+      }
+    }
+  },
+  "644": {
+    "id": "644",
+    "name": "Leo",
+    "Element": "terra",
+    "type": "Charakter",
+    "cost": 4,
+    "face": {
+      "front": {
+        "name": "Leo",
+        "type": "Charakter",
+        "cost": 4,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/644.jpg"
       }
     }
   },
@@ -3521,6 +4136,21 @@
         "type": "Ereignis",
         "cost": 5,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/652.jpg"
+      }
+    }
+  },
+  "653": {
+    "id": "653",
+    "name": "Zeitversatz",
+    "Element": "aeris",
+    "type": "Ereignis",
+    "cost": 6,
+    "face": {
+      "front": {
+        "name": "Zeitversatz",
+        "type": "Ereignis",
+        "cost": 6,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/653.jpg"
       }
     }
   },
@@ -3719,6 +4349,21 @@
       }
     }
   },
+  "667": {
+    "id": "667",
+    "name": "Druckpunkte",
+    "Element": "aqua",
+    "type": "Ereignis",
+    "cost": 4,
+    "face": {
+      "front": {
+        "name": "Druckpunkte",
+        "type": "Ereignis",
+        "cost": 4,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/667.jpg"
+      }
+    }
+  },
   "668": {
     "id": "668",
     "name": "Propaganda für die Armee",
@@ -3764,6 +4409,21 @@
       }
     }
   },
+  "671": {
+    "id": "671",
+    "name": "Stilles Wasser",
+    "Element": "aqua",
+    "type": "Ereignis",
+    "cost": 3,
+    "face": {
+      "front": {
+        "name": "Stilles Wasser",
+        "type": "Ereignis",
+        "cost": 3,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/671.jpg"
+      }
+    }
+  },
   "672": {
     "id": "672",
     "name": "Züngelnde Flammen",
@@ -3776,6 +4436,21 @@
         "type": "Manifestation",
         "cost": 1,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/672.jpg"
+      }
+    }
+  },
+  "673": {
+    "id": "673",
+    "name": "Schwarzer Haufen",
+    "Element": "ignis",
+    "type": "Ereignis",
+    "cost": 3,
+    "face": {
+      "front": {
+        "name": "Schwarzer Haufen",
+        "type": "Ereignis",
+        "cost": 3,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/673.jpg"
       }
     }
   },
@@ -3821,6 +4496,21 @@
         "type": "Ereignis",
         "cost": 5,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/676.jpg"
+      }
+    }
+  },
+  "677": {
+    "id": "677",
+    "name": "Sturmangriff!",
+    "Element": "ignis",
+    "type": "Ereignis",
+    "cost": 4,
+    "face": {
+      "front": {
+        "name": "Sturmangriff!",
+        "type": "Ereignis",
+        "cost": 4,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/677.jpg"
       }
     }
   },
