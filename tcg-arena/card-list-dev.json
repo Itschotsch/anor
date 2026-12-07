@@ -614,6 +614,21 @@
       }
     }
   },
+  "246": {
+    "id": "246",
+    "name": "Kraftkugelsammler",
+    "Element": "ungeprägt",
+    "type": "Charakter",
+    "cost": 3,
+    "face": {
+      "front": {
+        "name": "Kraftkugelsammler",
+        "type": "Charakter",
+        "cost": 3,
+        "image": "https://itschotsch.github.io/anor/export/dev/jpg/246.jpg"
+      }
+    }
+  },
   "257": {
     "id": "257",
     "name": "Spontane Kreativität",
