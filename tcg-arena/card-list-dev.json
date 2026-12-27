@@ -169,12 +169,12 @@
     "name": "Tirolitklumpen",
     "Element": "ungeprägt",
     "type": "Manifestation",
-    "cost": 2,
+    "cost": 3,
     "face": {
       "front": {
         "name": "Tirolitklumpen",
         "type": "Manifestation",
-        "cost": 2,
+        "cost": 3,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/171.jpg"
       }
     }
@@ -631,13 +631,13 @@
   },
   "257": {
     "id": "257",
-    "name": "Spontane Kreativität",
+    "name": "Listige Finte",
     "Element": "aqua",
     "type": "Ereignis",
     "cost": 2,
     "face": {
       "front": {
-        "name": "Spontane Kreativität",
+        "name": "Listige Finte",
         "type": "Ereignis",
         "cost": 2,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/257.jpg"
@@ -871,13 +871,13 @@
   },
   "329": {
     "id": "329",
-    "name": "Rasender Vulkangolem",
+    "name": "Rasender Glutgolem",
     "Element": "ignis",
     "type": "Charakter",
     "cost": 7,
     "face": {
       "front": {
-        "name": "Rasender Vulkangolem",
+        "name": "Rasender Glutgolem",
         "type": "Charakter",
         "cost": 7,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/329.jpg"
@@ -961,13 +961,13 @@
   },
   "345": {
     "id": "345",
-    "name": "Magicatempel",
+    "name": "Magistra Anais Spiegelkammer",
     "Element": "magica",
     "type": "Manifestation",
     "cost": 4,
     "face": {
       "front": {
-        "name": "Magicatempel",
+        "name": "Magistra Anais Spiegelkammer",
         "type": "Manifestation",
         "cost": 4,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/345.jpg"
@@ -1261,13 +1261,13 @@
   },
   "374": {
     "id": "374",
-    "name": "Wache des Trosses",
+    "name": "Keno tom Brook",
     "Element": "aqua",
     "type": "Charakter",
     "cost": 4,
     "face": {
       "front": {
-        "name": "Wache des Trosses",
+        "name": "Keno tom Brook",
         "type": "Charakter",
         "cost": 4,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/374.jpg"
@@ -1306,13 +1306,13 @@
   },
   "380": {
     "id": "380",
-    "name": "Leichtsinnige Schützin",
+    "name": "Droolashu",
     "Element": "aeris",
     "type": "Charakter",
     "cost": 3,
     "face": {
       "front": {
-        "name": "Leichtsinnige Schützin",
+        "name": "Droolashu",
         "type": "Charakter",
         "cost": 3,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/380.jpg"
@@ -1381,13 +1381,13 @@
   },
   "389": {
     "id": "389",
-    "name": "Hüne",
+    "name": "Alric Schwalbenruf-Der Bastard von Schwalbenruf",
     "Element": "terra",
     "type": "Charakter",
     "cost": 3,
     "face": {
       "front": {
-        "name": "Hüne",
+        "name": "Alric Schwalbenruf-Der Bastard von Schwalbenruf",
         "type": "Charakter",
         "cost": 3,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/389.jpg"
@@ -1411,13 +1411,13 @@
   },
   "391": {
     "id": "391",
-    "name": "Windiger Jäger",
+    "name": "Ma`Gusch",
     "Element": "aeris",
     "type": "Charakter",
     "cost": 2,
     "face": {
       "front": {
-        "name": "Windiger Jäger",
+        "name": "Ma`Gusch",
         "type": "Charakter",
         "cost": 2,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/391.jpg"
@@ -1651,13 +1651,13 @@
   },
   "457": {
     "id": "457",
-    "name": "Rasender Befehl",
+    "name": "Fanfare des Sturmwahns",
     "Element": "aeris",
     "type": "Ereignis",
     "cost": 4,
     "face": {
       "front": {
-        "name": "Rasender Befehl",
+        "name": "Fanfare des Sturmwahns",
         "type": "Ereignis",
         "cost": 4,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/457.jpg"
@@ -2326,13 +2326,13 @@
   },
   "513": {
     "id": "513",
-    "name": "Hinterhältiger Goblin",
+    "name": "Tarabas Nightshadow",
     "Element": "aqua",
     "type": "Charakter",
     "cost": 2,
     "face": {
       "front": {
-        "name": "Hinterhältiger Goblin",
+        "name": "Tarabas Nightshadow",
         "type": "Charakter",
         "cost": 2,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/513.jpg"
@@ -2446,13 +2446,13 @@
   },
   "521": {
     "id": "521",
-    "name": "Ritter der Sturmlande",
+    "name": "Morgalis Sturmklinge, Waffenmeister Aeris",
     "Element": "aeris",
     "type": "Charakter",
     "cost": 4,
     "face": {
       "front": {
-        "name": "Ritter der Sturmlande",
+        "name": "Morgalis Sturmklinge, Waffenmeister Aeris",
         "type": "Charakter",
         "cost": 4,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/521.jpg"
@@ -3016,13 +3016,13 @@
   },
   "564": {
     "id": "564",
-    "name": "EU08",
+    "name": "Katharina Krautschädl",
     "Element": "aeris",
     "type": "Charakter",
     "cost": 4,
     "face": {
       "front": {
-        "name": "EU08",
+        "name": "Katharina Krautschädl",
         "type": "Charakter",
         "cost": 4,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/564.jpg"
@@ -3241,13 +3241,13 @@
   },
   "584": {
     "id": "584",
-    "name": "Spiegelbild",
+    "name": "Geborgte Stärke",
     "Element": "magica",
     "type": "Ereignis",
     "cost": 2,
     "face": {
       "front": {
-        "name": "Spiegelbild",
+        "name": "Geborgte Stärke",
         "type": "Ereignis",
         "cost": 2,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/584.jpg"
@@ -3316,13 +3316,13 @@
   },
   "589": {
     "id": "589",
-    "name": "MU15",
+    "name": "Nachhall der Legenden",
     "Element": "magica",
     "type": "Ereignis",
     "cost": 3,
     "face": {
       "front": {
-        "name": "MU15",
+        "name": "Nachhall der Legenden",
         "type": "Ereignis",
         "cost": 3,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/589.jpg"
@@ -3721,13 +3721,13 @@
   },
   "620": {
     "id": "620",
-    "name": "Würfeltisch",
+    "name": "Waffenständer",
     "Element": "ignis",
     "type": "Manifestation",
     "cost": 4,
     "face": {
       "front": {
-        "name": "Würfeltisch",
+        "name": "Waffenständer",
         "type": "Manifestation",
         "cost": 4,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/620.jpg"
@@ -4006,13 +4006,13 @@
   },
   "639": {
     "id": "639",
-    "name": "ER07",
+    "name": "Freiherr Cato von Goldspitze",
     "Element": "aeris",
     "type": "Charakter",
     "cost": 5,
     "face": {
       "front": {
-        "name": "ER07",
+        "name": "Freiherr Cato von Goldspitze",
         "type": "Charakter",
         "cost": 5,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/639.jpg"
@@ -4351,13 +4351,13 @@
   },
   "663": {
     "id": "663",
-    "name": "Wasserschild",
+    "name": "Aquadom",
     "Element": "aqua",
     "type": "Manifestation",
     "cost": 4,
     "face": {
       "front": {
-        "name": "Wasserschild",
+        "name": "Aquadom",
         "type": "Manifestation",
         "cost": 4,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/663.jpg"
@@ -4501,13 +4501,13 @@
   },
   "673": {
     "id": "673",
-    "name": "Schwarzer Haufen",
+    "name": "Hieb in die Magengrube",
     "Element": "ignis",
     "type": "Ereignis",
     "cost": 3,
     "face": {
       "front": {
-        "name": "Schwarzer Haufen",
+        "name": "Hieb in die Magengrube",
         "type": "Ereignis",
         "cost": 3,
         "image": "https://itschotsch.github.io/anor/export/dev/jpg/673.jpg"
